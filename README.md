@@ -124,5 +124,5 @@ Também são utilizados mecanismos de validação de conexão, tratamento de err
 # 🎓 Finalidade
 Projeto acadêmico desenvolvido para a disciplina de Programação em C.
 
-Projeto acadêmico desenvolvido para a disciplina de Programação em C.
+
 
