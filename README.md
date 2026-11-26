@@ -1,4 +1,4 @@
-# Trabalho-impressora# 🖨️ Sistema de Controle de Impressora Térmica Elgin
+# Trabalho-impressora 🖨️ Sistema de Controle de Impressora Térmica Elgin
 
 # 📌 Sobre o projeto
 
