@@ -51,14 +51,15 @@ O programa utiliza autenticação com usuário e senha, permitindo até três te
 - GitHub
 - Compilador GCC
 
-# 📂 Estrutura do projeto
+## 📂 Estrutura do projeto
 
-|        *Arquivo*         |                            *Descrição*                       |
-|  main.c                  |                  Código-fonte principal do programa.         |
-|  E1_Impressora01.dll     |    Biblioteca responsável pela comunicação com a impressora. |
-|  XMLSAT.xml              |            Arquivo XML de teste para impressão SAT.          |
-|  CANC_SAT.xml            |            Arquivo XML de teste para cancelamento SAT.       |
-|  .gitignore              |                   Arquivos ignorados pelo Git.               |
+O projeto está organizado nos seguintes arquivos:
+
+- **`main.c`** — Código-fonte principal do programa, responsável pelas funcionalidades e pelo controle da impressora.
+- **`E1_Impressora01.dll`** — Biblioteca responsável pela comunicação com a impressora térmica Elgin.
+- **`XMLSAT.xml`** — Arquivo XML de teste utilizado na impressão SAT.
+- **`CANC_SAT.xml`** — Arquivo XML de teste utilizado na impressão de cancelamento SAT.
+- **`.gitignore`** — Arquivo que define quais arquivos devem ser ignorados pelo Git.
 
 # 💻 Requisitos para execução
 
